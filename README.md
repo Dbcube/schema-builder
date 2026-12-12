@@ -1,3 +1,8 @@
+> [!IMPORTANT]
+> **This repository has moved.** Dbcube is now open source (Apache 2.0) and developed in the monorepo:
+> **[Dbcube/Dbcube → `packages/schema-builder`](https://github.com/Dbcube/Dbcube/tree/main/packages/schema-builder)**. This repository is archived and read-only; please open issues and pull requests there.
+
+
 <p align="center">
   <a href="https://dbcube.dev">
     <img src="https://raw.githubusercontent.com/Dbcube/website/main/public/banners/schema-builder.png" alt="@dbcube/schema-builder" width="100%">
